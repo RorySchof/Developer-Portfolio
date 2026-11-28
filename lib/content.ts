@@ -208,6 +208,10 @@ export const technologyGroups = [
       "Machine Learning",
     ],
   },
+  {
+    title: "Testing & CI/CD",
+    items: ["Vitest", "Unit Testing", "Playwright", "GitHub Actions", "CI/CD"],
+  },
 ] as const;
 
 export function projectLinkLabel(projectName: string, label: string) {
