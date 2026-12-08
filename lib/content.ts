@@ -156,6 +156,10 @@ export const projects: Project[] = [
     },
     secondaryLinks: [
       { label: "GitHub", href: "https://github.com/RorySchof/roof-inspector" },
+      {
+        label: "Research Brief",
+        href: "/work/roof-inspector-technical-brief.pdf",
+      },
     ],
     image: {
       src: "/work/roof-inspector.png",

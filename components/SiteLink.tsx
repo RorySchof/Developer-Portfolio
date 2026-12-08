@@ -59,7 +59,7 @@ export function SiteLink({
       {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
     >
       {children}
-      {showArrow && external ? <ExternalArrow /> : null}
+      {showArrow ? <ExternalArrow /> : null}
     </a>
   );
 }

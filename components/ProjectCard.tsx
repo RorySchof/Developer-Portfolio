@@ -173,7 +173,7 @@ function ProjectLinks({
 function projectLinks(project: Project): CardLink[] {
   return [
     { ...project.primaryLink, variant: "primary" as const },
-    ...project.secondaryLinks.slice(0, 1).map((link) => ({
+    ...project.secondaryLinks.map((link) => ({
       ...link,
       variant: "accent" as const,
     })),
