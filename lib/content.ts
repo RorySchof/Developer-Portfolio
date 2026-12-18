@@ -94,7 +94,7 @@ export const projects: Project[] = [
       href: "https://www.clienttempo.com/",
     },
     secondaryLinks: [
-      { label: "GitHub", href: "https://github.com/RorySchof/ClientTempo" },
+      { label: "GitHub", href: "https://github.com/RorySchof/ClientTempo-portfolio" },
     ],
     image: {
       src: "/work/clienttempo-dashboard.png",
